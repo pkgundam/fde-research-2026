@@ -2,6 +2,8 @@
 
 Looking to become an FDE? I analyzed 276 job postings from 151 companies. The most requested skill is not a technical one.
 
+**New:** [The FDE Universe: an FDE engagement, week by week, the decisions and the trade-offs](the-fde-universe.md) · [video](https://youtu.be/dmEHXO9L0Wk)
+
 ## What an FDE is
 
 A Forward Deployed Engineer is an engineer who works inside the customer's world. You sit with the customer, find the workflow that hurts, build something against their data, wire it into their systems, and get it running in their environment. Then you carry what you learned back to the product team. The title is new in many companies, but the work looks familiar to anyone who has delivered software into a client's organisation.
